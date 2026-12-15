@@ -1,0 +1,11 @@
+project: savantenvs/goxel
+target: fuzz_palette
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_palette/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_palette
+    libfuzzer: true
+    timeout: 5

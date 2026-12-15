@@ -1,0 +1,7 @@
+# Goxel 0.15.2
+# One line per voxel
+# X Y Z RRGGBB
+0 0 0 00ff28
+1 0 0 14f629
+2 0 0 28ed2a
+3 0 0 3ce42b

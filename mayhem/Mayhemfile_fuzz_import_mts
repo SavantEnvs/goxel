@@ -1,0 +1,11 @@
+project: savantenvs/goxel
+target: fuzz_import_mts
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_import_mts/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_import_mts
+    libfuzzer: true
+    timeout: 5
